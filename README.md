@@ -28,5 +28,3 @@
   <br>
   $\color{#778c9e}{\text{always }}\color{#849caa}{\text{open }}\color{#90abb5}{\text{to }}\color{#9dbac0}{\text{interacting }}\color{#aac6c8}{\text{with }}\color{#b4d1ce}{\text{others, }}\color{#bcd7d2}{\text{i }}\color{#c2dcd5}{\text{accept }}\color{#bcd7d2}{\text{any }}\color{#b4d1ce}{\text{and }}\color{#aac6c8}{\text{all }}\color{#9dbac0}{\text{frqs }}\color{#90abb5}{\text{unless }}\color{#849caa}{\text{you're }}\color{#778c9e}{\text{weird.}}$
 </p>
-  $\color{#778c9e}{\text{always }}\color{#849caa}{\text{welcome }}\color{#90abb5}{\text{to }}\color{#9dbac0}{\text{interacting }}\color{#aac6c8}{\text{with }}\color{#b4d1ce}{\text{others, }}\color{#bcd7d2}{\text{i }}\color{#c2dcd5}{\text{accept }}\color{#bcd7d2}{\text{any }}\color{#b4d1ce}{\text{and }}\color{#aac6c8}{\text{all }}\color{#9dbac0}{\text{frq's }}\color{#90abb5}{\text{unless }}\color{#849caa}{\text{your }}\color{#778c9e}{\text{weird.}}$
-</p>
