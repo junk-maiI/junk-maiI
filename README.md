@@ -1,4 +1,7 @@
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ruffledram&label=CLICKS&color=91a9b6">
+</p>
+
 
 <p align="center">
   $\color{#778c9e}{\text{Hello, }}\color{#91a9b6}{\text{you }}\color{#aac5c9}{\text{can }}\color{#c2dcd5}{\text{call }}\color{#c2dcd5}{\text{me }}\color{#aac5c9}{\text{Swap }}\color{#91a9b6}{\text{or }}\color{#778c9e}{\text{Spamton}}$
