@@ -24,7 +24,9 @@
 </p>
 
 <p align="center">
-  $\color{#778c9e}{\text{This }}\color{#8198a8}{\text{account }}\color{#8ca5b2}{\text{will }}\color{#98b2bb}{\text{probably }}\color{#a3bfc3}{\text{only }}\color{#aecacb}{\text{show }}\color{#b8d4d0}{\text{on }}\color{#bed9d3}{\text{my }}\color{#c2dcd5}{\text{various }}\color{#bed9d3}{\text{spamton }}\color{#b8d4d0}{\text{ponies, }}\color{#aecacb}{\text{so }}\color{#a3bfc3}{\text{hello }}\color{#98b2bb}{\text{if }}\color{#8ca5b2}{\text{you've }}\color{#8198a8}{\text{found }}\color{#778c9e}{\text{it!}}$
+  $\color{#778c9e}{\text{This }}\color{#8198a8}{\text{account }}\color{#8ca5b2}{\text{is }}\color{#98b2bb}{\text{exclusively }}\color{#a3bfc3}{\text{used }}\color{#aecacb}{\text{for }}\color{#b8d4d0}{\text{my }}\color{#c2dcd5}{\text{Spamton }}\color{#b8d4d0}{\text{ponies, }}\color{#aecacb}{\text{so }}\color{#a3bfc3}{\text{hello }}\color{#98b2bb}{\text{if }}\color{#8ca5b2}{\text{you've }}\color{#8198a8}{\text{found }}\color{#778c9e}{\text{it!}}$
   <br>
+  $\color{#778c9e}{\text{always }}\color{#849caa}{\text{open }}\color{#90abb5}{\text{to }}\color{#9dbac0}{\text{interacting }}\color{#aac6c8}{\text{with }}\color{#b4d1ce}{\text{others, }}\color{#bcd7d2}{\text{i }}\color{#c2dcd5}{\text{accept }}\color{#bcd7d2}{\text{any }}\color{#b4d1ce}{\text{and }}\color{#aac6c8}{\text{all }}\color{#9dbac0}{\text{frqs }}\color{#90abb5}{\text{unless }}\color{#849caa}{\text{you're }}\color{#778c9e}{\text{weird.}}$
+</p>
   $\color{#778c9e}{\text{always }}\color{#849caa}{\text{welcome }}\color{#90abb5}{\text{to }}\color{#9dbac0}{\text{interacting }}\color{#aac6c8}{\text{with }}\color{#b4d1ce}{\text{others, }}\color{#bcd7d2}{\text{i }}\color{#c2dcd5}{\text{accept }}\color{#bcd7d2}{\text{any }}\color{#b4d1ce}{\text{and }}\color{#aac6c8}{\text{all }}\color{#9dbac0}{\text{frq's }}\color{#90abb5}{\text{unless }}\color{#849caa}{\text{your }}\color{#778c9e}{\text{weird.}}$
 </p>
