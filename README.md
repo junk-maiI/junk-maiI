@@ -1,19 +1,23 @@
 <p align="center">
-  $\color{#6e96b5}{\text{DR }}\color{#c2dcd5}{\text{ALT}}$
+  $\color{#b59792}{\text{𓂃ㅤꕮㅤ}}\color{#b2c8ce}{\text{DR }}\color{#c2dcd5}{\text{ALT}}\color{#b59792}{\text{ㅤ𓈒𓏸}}$
 </p>
 
 <p align="center">
-  $\color{#6e96b5}{\text{Hello, }}\color{#87afc5}{\text{you }}\color{#a5c5d0}{\text{can }}\color{#c2dcd5}{\text{call }}\color{#c2dcd5}{\text{me }}\color{#a5c5d0}{\text{Swap }}\color{#87afc5}{\text{or }}\color{#6e96b5}{\text{Spamton}}$
+  $\color{#778c9e}{\text{Hello, }}\color{#91a9b6}{\text{you }}\color{#aac5c9}{\text{can }}\color{#c2dcd5}{\text{call }}\color{#c2dcd5}{\text{me }}\color{#aac5c9}{\text{Swap }}\color{#91a9b6}{\text{or }}\color{#778c9e}{\text{Spamton}}$
   <br>
-  $\color{#6e96b5}{\text{this }}\color{#87afc5}{\text{is }}\color{#a5c5d0}{\text{my }}\color{#c2dcd5}{\text{deltarune }}\color{#a5c5d0}{\text{centered }}\color{#6e96b5}{\text{alt.}}$
+  $\color{#b59792}{\text{𓂃ㅤ}}\color{#778c9e}{\text{this }}\color{#a0b6bf}{\text{is }}\color{#c2dcd5}{\text{my }}\color{#c2dcd5}{\text{deltarune }}\color{#a0b6bf}{\text{centered }}\color{#778c9e}{\text{alt.}}$
 </p>
 
 <p align="center">
-  $\color{#6e96b5}{\text{──}}\color{#a5c5d0}{\text{─ㅤ}}\color{#c2dcd5}{\text{୨୧}}\color{#a5c5d0}{\text{ㅤ─}}\color{#6e96b5}{\text{──}}$
+  $\color{#897877}{\text{──}}\color{#b59792}{\text{─ㅤ}}\color{#dedfd6}{\text{୨୧}}\color{#b59792}{\text{ㅤ─}}\color{#897877}{\text{──}}$
 </p>
 
 <p align="center">
-  $\color{#6e96b5}{\text{This }}\color{#799fbb}{\text{account }}\color{#87afc5}{\text{will }}\color{#94b8ca}{\text{probably }}\color{#a5c5d0}{\text{only }}\color{#b0cfd5}{\text{show }}\color{#b9d5d5}{\text{on }}\color{#bfd9d5}{\text{my }}\color{#c2dcd5}{\text{various }}\color{#bfd9d5}{\text{spamton }}\color{#b9d5d5}{\text{ponies, }}\color{#b0cfd5}{\text{so }}\color{#a5c5d0}{\text{hello }}\color{#94b8ca}{\text{if }}\color{#87afc5}{\text{you've }}\color{#799fbb}{\text{found }}\color{#6e96b5}{\text{it!}}$
+  $\color{#778c9e}{\text{This }}\color{#8198a8}{\text{account }}\color{#8ca5b2}{\text{will }}\color{#98b2bb}{\text{probably }}\color{#a3bfc3}{\text{only }}\color{#aecacb}{\text{show }}\color{#b8d4d0}{\text{on }}\color{#bed9d3}{\text{my }}\color{#c2dcd5}{\text{various }}\color{#bed9d3}{\text{spamton }}\color{#b8d4d0}{\text{ponies, }}\color{#aecacb}{\text{so }}\color{#a3bfc3}{\text{hello }}\color{#98b2bb}{\text{if }}\color{#8ca5b2}{\text{you've }}\color{#8198a8}{\text{found }}\color{#778c9e}{\text{it!}}$
   <br>
-  $\color{#6e96b5}{\text{always }}\color{#799fbb}{\text{welcome }}\color{#87afc5}{\text{to }}\color{#94b8ca}{\text{interacting }}\color{#a5c5d0}{\text{with }}\color{#b0cfd5}{\text{others, }}\color{#b9d5d5}{\text{i }}\color{#c2dcd5}{\text{accept }}\color{#b9d5d5}{\text{any }}\color{#b0cfd5}{\text{and }}\color{#a5c5d0}{\text{all }}\color{#94b8ca}{\text{frq's }}\color{#87afc5}{\text{unless }}\color{#799fbb}{\text{your }}\color{#6e96b5}{\text{weird to me or others.}}$
+  $\color{#778c9e}{\text{always }}\color{#849caa}{\text{welcome }}\color{#90abb5}{\text{to }}\color{#9dbac0}{\text{interacting }}\color{#aac6c8}{\text{with }}\color{#b4d1ce}{\text{others, }}\color{#bcd7d2}{\text{i }}\color{#c2dcd5}{\text{accept }}\color{#bcd7d2}{\text{any }}\color{#b4d1ce}{\text{and }}\color{#aac6c8}{\text{all }}\color{#9dbac0}{\text{frq's }}\color{#90abb5}{\text{unless }}\color{#849caa}{\text{your }}\color{#778c9e}{\text{weird.}}$
+</p>
+
+<p align="center">
+  $\color{#897877}{\text{𓈒ㅤ}}\color{#b59792}{\text{𓏸ㅤ}}\color{#dedfd6}{\text{✧}}\color{#b59792}{\text{ㅤ𓏸}}\color{#897877}{\text{ㅤ𓈒}}$
 </p>
