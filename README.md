@@ -17,7 +17,3 @@
   <br>
   $\color{#6e96b5}{\text{always }}\color{#799fbb}{\text{welcome }}\color{#87afc5}{\text{to }}\color{#94b8ca}{\text{interacting }}\color{#a5c5d0}{\text{with }}\color{#b0cfd5}{\text{others, }}\color{#b9d5d5}{\text{i }}\color{#c2dcd5}{\text{accept }}\color{#b9d5d5}{\text{any }}\color{#b0cfd5}{\text{and }}\color{#a5c5d0}{\text{all }}\color{#94b8ca}{\text{frq's }}\color{#87afc5}{\text{unless }}\color{#799fbb}{\text{your }}\color{#6e96b5}{\text{weird.}}$
 </p>
-
-<p align="center">
-  $\color{#6e96b5}{\text{𓈒ㅤ}}\color{#a5c5d0}{\text{𓏸ㅤ}}\color{#c2dcd5}{\text{✧}}\color{#a5c5d0}{\text{ㅤ𓏸}}\color{#6e96b5}{\text{ㅤ𓈒}}$
-</p>
