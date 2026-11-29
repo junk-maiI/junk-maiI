@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/1500614918192365719/1576659499144454194/Untitled7_20261129120141.png" width="400">
+  <img src="https://media.discordapp.net/attachments/1500614918192365719/1576659499144454194/Untitled7_20261129120141.png?ex=6b0dba15&is=6b0c6895&hm=cee75aaf3af1ddeb284f383a6d5c82acaae0472312147aeb46dd72d618117ab3" width="400">
 </p>
 
 <p align="center">
