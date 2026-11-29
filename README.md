@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  $\color{#778c9e}{\text{This }}\color{#8198a8}{\text{account }}\color{#8ca5b2}{\text{is }}\color{#98b2bb}{\text{exclusively }}\color{#a3bfc3}{\text{used }}\color{#aecacb}{\text{for }}\color{#b8d4d0}{\text{my }}\color{#c2dcd5}{\text{Spamton }}\color{#b8d4d0}{\text{ponies, }}\color{#aecacb}{\text{so }}\color{#8ca5b2}{\text{you've }}\color{#8198a8}{\text{found }}\color{#778c9e}{\text{it!}}$
+  $\color{#778c9e}{\text{This }}\color{#8198a8}{\text{account }}\color{#8ca5b2}{\text{is }}\color{#98b2bb}{\text{exclusively }}\color{#a3bfc3}{\text{used }}\color{#aecacb}{\text{for }}\color{#b8d4d0}{\text{my }}\color{#c2dcd5}{\text{Spamton }}\color{#b8d4d0}{\text{ponies }}$
   <br>
   $\color{#778c9e}{\text{always }}\color{#849caa}{\text{open }}\color{#90abb5}{\text{to }}\color{#9dbac0}{\text{interacting }}\color{#aac6c8}{\text{with }}\color{#b4d1ce}{\text{others, }}\color{#bcd7d2}{\text{i }}\color{#c2dcd5}{\text{accept }}\color{#bcd7d2}{\text{any }}\color{#b4d1ce}{\text{and }}\color{#aac6c8}{\text{all }}\color{#9dbac0}{\text{frqs }}\color{#90abb5}{\text{unless }}\color{#849caa}{\text{you're }}\color{#778c9e}{\text{weird.}}$
 </p>
