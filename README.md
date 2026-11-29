@@ -1,6 +1,4 @@
 <p align="center">
-  $\color{#b59792}{\text{  ꕮㅤ}}\color{#b2c8ce}{\text{DR }}\color{#c2dcd5}{\text{ALT}}\color{#b59792}$
-</p>
 
 <p align="center">
   $\color{#778c9e}{\text{Hello, }}\color{#91a9b6}{\text{you }}\color{#aac5c9}{\text{can }}\color{#c2dcd5}{\text{call }}\color{#c2dcd5}{\text{me }}\color{#aac5c9}{\text{Swap }}\color{#91a9b6}{\text{or }}\color{#778c9e}{\text{Spamton}}$
