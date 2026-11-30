@@ -20,13 +20,39 @@
   $\color{#897877}{\text{──}}\color{#b59792}{\text{─ㅤ}}\color{#dedfd6}{\text{୨୧}}\color{#b59792}{\text{ㅤ─}}\color{#897877}{\text{──}}$
 </p>
 
-<p align="center">
-<p align="center">
-<a href="https://lordofads.atabook.org/"> ﹫</a> ㅤ
-<a href="https://pronouns.cc/@rvffled"> ﹫</a> ㅤ
-<a href="https://discordapp.com/users/589684728404115461"> ﹫</a> ㅤ
-<a href="https://www.patreon.com/cw/HyperzChaos"> ﹫</a> ㅤ
-</p>
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      $\color{#778c9e}{\text{ata}}$
+      <br>
+      <a href="https://lordofads.atabook.org/">﹫</a>
+    </td>
+    <td align="center">
+      $\color{#aac5c9}{\text{prns.cc}}$
+      <br>
+      <a href="https://pronouns.cc/@rvffled">﹫</a>
+    </td>
+    <td align="center">
+      $\color{#c2dcd5}{\text{discord}}$
+      <br>
+      <a href="https://discordapp.com/users/589684728404115461">﹫</a>
+    </td>
+    <td align="center">
+      $\color{#b59792}{\text{patreon}}$
+      <br>
+      <a href="https://www.patreon.com/cw/HyperzChaos">﹫</a>
+    </td>
+    <td align="center">
+      $\color{#897877}{\text{rentry}}$
+      <br>
+      $\color{#b59792}{\text{wip}}$
+    </td>
+  </tr>
+</table>
+
+</div>
 
 <p align="center">
   $\color{#778c9e}{\text{This }}\color{#8198a8}{\text{account }}\color{#8ca5b2}{\text{is }}\color{#98b2bb}{\text{exclusively }}\color{#a3bfc3}{\text{used }}\color{#aecacb}{\text{for }}\color{#b8d4d0}{\text{my }}\color{#c2dcd5}{\text{Spamton }}\color{#b8d4d0}{\text{ponies }}$
