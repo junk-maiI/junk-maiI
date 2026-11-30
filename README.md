@@ -2,6 +2,8 @@
   <img src="https://komarev.com/ghpvc/?username=ruffledram&label=CLICKS&color=91a9b6&style=flat-square">
 </p>
 
+<table>
+  <tr>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=20&duration=3500&pause=2000&color=C2DCD5&center=true&vCenter=true&repeat=true&width=450&height=45&lines=All+down+hill+since+%2797..." alt=" "All down hill since '97..." />
 </p>
@@ -16,8 +18,7 @@
 
 <div align="center">
 
-<table>
-  <tr>
+
     <td align="center">
       $\color{#778c9e}{\text{ata}}$
       <br>
