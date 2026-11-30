@@ -21,7 +21,7 @@
     <td align="center">
       $\color{#778c9e}{\text{ata}}$
       <br>
-      <a href="https://lordofads.atabook.org/">﹫</a>
+      <a href="https://rvffled.atabook.org/">﹫</a>
     </td>
     <td align="center">
       $\color{#aac5c9}{\text{prns.cc}}$
