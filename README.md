@@ -22,9 +22,10 @@
 
 <p align="center">
 <p align="center">
-<a href="https://lordofads.atabook.org/"> ﹫ ̮ ata</a> ㅤ
-<a href="https://pronouns.cc/@rvffled"> ﹫ ̮ prn.cc</a> ㅤ
-<a href="https://discordapp.com/users/589684728404115461"> ﹫ ̮  disc</a> ㅤ
+<a href="https://lordofads.atabook.org/"> ﹫</a> ㅤ
+<a href="https://pronouns.cc/@rvffled"> ﹫</a> ㅤ
+<a href="https://discordapp.com/users/589684728404115461"> ﹫</a> ㅤ
+<a href="https://www.patreon.com/cw/HyperzChaos"> ﹫</a> ㅤ
 </p>
 
 <p align="center">
