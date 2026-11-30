@@ -11,12 +11,6 @@
 </p>
 
 <p align="center">
-  $\color{#778c9e}{\text{Hello, }}\color{#91a9b6}{\text{you }}\color{#aac5c9}{\text{can }}\color{#c2dcd5}{\text{call }}\color{#c2dcd5}{\text{me }}\color{#aac5c9}{\text{Swap }}\color{#91a9b6}{\text{or }}\color{#778c9e}{\text{Spamton}}$
-  <br>
-  $\color{#b59792}{\text{ ! }}\color{#778c9e}{\text{this }}\color{#a0b6bf}{\text{is }}\color{#c2dcd5}{\text{my }}\color{#c2dcd5}{\text{deltarune }}\color{#a0b6bf}{\text{centered }}\color{#778c9e}{\text{alt.}}$
-</p>
-
-<p align="center">
   $\color{#897877}{\text{──}}\color{#b59792}{\text{─ㅤ}}\color{#dedfd6}{\text{୨୧}}\color{#b59792}{\text{ㅤ─}}\color{#897877}{\text{──}}$
 </p>
 
