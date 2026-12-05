@@ -54,11 +54,13 @@
     $\color{#b59792}{\scriptsize\text{honorable mentions...}}$
     <br>
     <a href="https://github.com/CosmeticStar"><b>star</b></a>
-    <br><a href="https://github.com/intermetalliclunation"><b>lun</b></a>
+    <br><a href="https://github.com/intermetalliclunation"><b>lune</b></a>
     <br>
      <a href="https://github.com/potentiallyhomelessman"><b>dess / asra</b></a>
     <br>
-    <a href="https://github.com/sanestpsychopathever"><b>psy</b></a>
+    <a href="https://github.com/sanestpsychopathever"><b>psycho</b></a>
+    <br>
+     <a href="https://github.com/frutigersprout"><b>rin</b></a>
   </p>
   
 </details>
