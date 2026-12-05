@@ -40,10 +40,10 @@
   </p>
 
   <p align="center">
-    <a href="https://github.com/thydoxtrine"><b>@thydoxtrine</b></a> ㅤ
-    <a href="https://github.com/DWN-Infinity"><b>@DWN-Infinity</b></a>
+    <a href="https://github.com/thydoxtrine"><b>dix</b></a> ㅤ
+    <a href="https://github.com/DWN-Infinity"><b>zero</b></a>
     <br>
-    <a href="https://github.com/08clipse"><b>@08clipse</b></a> ㅤ
+    <a href="https://github.com/08clipse"><b>miles</b></a> ㅤ
   </p>
 
   <p align="center">
@@ -53,11 +53,13 @@
   <p align="center">
     $\color{#b59792}{\scriptsize\text{honorable mentions...}}$
     <br>
-    <a href="https://github.com/CosmeticStar"><b>@CosmeticStar</b></a>
+    <a href="https://github.com/CosmeticStar"><b>star</b></a>
     <br>
- <a href="https://github.com/potentiallyhomelessman"><b>@potentiallyhomelessman</b></a>
+    <br><a href="https://github.com/intermetalliclunation"><b>lun</b></a>
     <br>
-    <a href="https://github.com/sanestpsychopathever"><b>@sanestpsychopathever</b></a>
+     <a href="https://github.com/potentiallyhomelessman"><b>dess / asra</b></a>
+    <br>
+    <a href="https://github.com/sanestpsychopathever"><b>psy</b></a>
   </p>
   
 </details>
