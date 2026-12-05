@@ -21,6 +21,37 @@
   &nbsp;&nbsp;&nbsp;
   <a href="https://discordapp.com/users/589684728404115461"><img src="https://64.media.tumblr.com/a9ba5e66b67c3c59eb9fb0e7a5f7c76f/4700bb5fff093883-53/s75x75_c1/3169a52f40a7e3553c4e08ddfeeb602d55fab7fa.gifv" width="50" alt="discord" title="add me on discord!"></a>
 
+<details align="center">
+  <summary>
+    $\color{#b59792}{\text{୨୧ㅤ}}\color{#91a9b6}{\text{my }}\color{#c2dcd5}{\text{beloved }}\color{#91a9b6}{\text{friends}}\color{#b59792}{\text{ㅤ୨୧}}$
+  </summary>
+
+  <br>
+
+  <p align="center">
+    $\color{#b59792}{\text{𓂃ㅤ♡ㅤ𓂃}}$
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/thydoxtrine"><b>@thydoxtrine</b></a> ㅤ
+    <a href="https://github.com/DWN-Infinity"><b>@DWN-Infinity</b></a>
+    <br>
+    <a href="https://github.com/08clipse"><b>@08clipse</b></a> ㅤ
+    <a href="https://github.com/CosmeticStar"><b>@CosmeticStar</b></a>
+  </p>
+
+  <p align="center">
+    $\color{#897877}{\text{──}}\color{#b59792}{\text{─ㅤ}}\color{#dedfd6}{\text{♡}}\color{#b59792}{\text{ㅤ─}}\color{#897877}{\text{──}}$
+  </p>
+
+  <br>
+
+  <p align="center">
+    <a href="https://github.com/frutigersprout"><b>@frutigersprout</b></a>
+  </p>
+
+</details>
+
 <br>
 
 <p align="center">
