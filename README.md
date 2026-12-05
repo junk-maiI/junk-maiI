@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://64.media.tumblr.com/6cebb08cbf82e2609573753084e74488/15ad6c07f4ef893c-f4/s1280x1920/e342990bb67230a17f26159bbc6897291b90c77e.pnj">
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=ruffledram&label=✉&color=91a9b6&style=flat-square">
 </p>
 
