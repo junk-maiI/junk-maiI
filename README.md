@@ -21,12 +21,6 @@
   &nbsp;&nbsp;&nbsp;
   <a href="https://discordapp.com/users/589684728404115461"><img src="https://64.media.tumblr.com/a9ba5e66b67c3c59eb9fb0e7a5f7c76f/4700bb5fff093883-53/s75x75_c1/3169a52f40a7e3553c4e08ddfeeb602d55fab7fa.gifv" width="50" alt="discord" title="add me on discord!"></a>
 
-  <br>
-
-  $\color{#778c9e}{\scriptsize\text{ata}}\color{#b59792}{\scriptsize\text{　　.　　}}\color{#aac5c9}{\scriptsize\text{prns}}\color{#b59792}{\scriptsize\text{　　.　　}}\color{#c2dcd5}{\scriptsize\text{discord}}$
-
-</div>
-
 <br>
 
 <p align="center">
