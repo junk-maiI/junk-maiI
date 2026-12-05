@@ -55,10 +55,10 @@
     <br>
     <a href="https://github.com/CosmeticStar"><b>@CosmeticStar</b></a>
     <br>
-    <a href="https://github.com/frutigersprout"><b>@frutigersprout</b></a>
  <a href="https://github.com/potentiallyhomelessman"><b>@potentiallyhomelessman</b></a>
     <br>
     <a href="https://github.com/sanestpsychopathever"><b>@sanestpsychopathever</b></a>
+   <a href="https://github.com/frutigersprout"><b>@frutigersprout</b></a>
   </p>
   
 </details>
