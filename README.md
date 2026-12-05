@@ -23,13 +23,20 @@
 
 <details align="center">
   <summary>
-    $\color{#b59792}{\text{୨୧ㅤ}}\color{#91a9b6}{\text{my }}\color{#c2dcd5}{\text{beloved }}\color{#91a9b6}{\text{friends}}\color{#b59792}{\text{ㅤ୨୧}}$
+    $\color{#b59792}{\text{my }}\color{#c2dcd5}{\text{pals}}$
   </summary>
 
   <br>
 
   <p align="center">
-    $\color{#b59792}{\text{𓂃ㅤ♡ㅤ𓂃}}$
+    $\color{#b59792}{\text{𓂃ㅤ💌ㅤ𓂃}}$
+  </p>
+
+  <p align="center">
+    <a href="https://discordapp.com/users/890628130832801854"><b>marb</b></a> ㅤ
+    <a href="https://discordapp.com/users/593540981325037618"><b>rayne</b></a> ㅤ
+    <a href="https://discordapp.com/users/1238986415015198721"><b>usui / usu</b></a> ㅤ
+    <a href="https://discordapp.com/users/921471343583723520"><b>cheetos</b></a>
   </p>
 
   <p align="center">
@@ -37,21 +44,24 @@
     <a href="https://github.com/DWN-Infinity"><b>@DWN-Infinity</b></a>
     <br>
     <a href="https://github.com/08clipse"><b>@08clipse</b></a> ㅤ
+  </p>
+
+  <p align="center">
+    $\color{#897877}{\text{──}}\color{#b59792}{\text{─ㅤ}}\color{#dedfd6}{\text{!}}\color{#b59792}{\text{ㅤ─}}\color{#897877}{\text{──}}$
+  </p>
+
+  <p align="center">
+    $\color{#b59792}{\scriptsize\text{honorable mentions...}}$
+    <br>
     <a href="https://github.com/CosmeticStar"><b>@CosmeticStar</b></a>
-  </p>
-
-  <p align="center">
-    $\color{#897877}{\text{──}}\color{#b59792}{\text{─ㅤ}}\color{#dedfd6}{\text{♡}}\color{#b59792}{\text{ㅤ─}}\color{#897877}{\text{──}}$
-  </p>
-
-  <br>
-
-  <p align="center">
+    <br>
     <a href="https://github.com/frutigersprout"><b>@frutigersprout</b></a>
+ <a href="https://github.com/potentiallyhomelessman"><b>@potentiallyhomelessman</b></a>
+    <br>
+    <a href="https://github.com/sanestpsychopathever"><b>@sanestpsychopathever</b></a>
   </p>
-
+  
 </details>
-
 <br>
 
 <p align="center">
