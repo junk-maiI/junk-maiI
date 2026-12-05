@@ -54,7 +54,6 @@
     $\color{#b59792}{\scriptsize\text{honorable mentions...}}$
     <br>
     <a href="https://github.com/CosmeticStar"><b>star</b></a>
-    <br>
     <br><a href="https://github.com/intermetalliclunation"><b>lun</b></a>
     <br>
      <a href="https://github.com/potentiallyhomelessman"><b>dess / asra</b></a>
