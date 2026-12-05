@@ -36,11 +36,10 @@
     <a href="https://discordapp.com/users/890628130832801854"><b>marb</b></a> ㅤ
     <a href="https://discordapp.com/users/593540981325037618"><b>rayne</b></a> ㅤ
     <a href="https://discordapp.com/users/1238986415015198721"><b>usui / usu</b></a> ㅤ
-    <a href="https://discordapp.com/users/921471343583723520"><b>cheetos</b></a>
   </p>
 
   <p align="center">
-    <a href="https://github.com/thydoxtrine"><b>dix</b></a> ㅤ
+    <a href="https://github.com/thydoxtrine"><b>dix</b></a>        
     <a href="https://github.com/DWN-Infinity"><b>zero</b></a>
     <br>
     <a href="https://github.com/08clipse"><b>miles</b></a> ㅤ
