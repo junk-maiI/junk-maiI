@@ -13,22 +13,19 @@
 <p align="center">
   $\color{#897877}{\text{──}}\color{#b59792}{\text{─ㅤ}}\color{#dedfd6}{\text{୨୧}}\color{#b59792}{\text{ㅤ─}}\color{#897877}{\text{──}}$
 </p>
+<div align="center">
 
-<p align="center">
-  <a href="https://rvffled.atabook.org/">
-    <img src="https://64.media.tumblr.com/e97d2c850e86daed6a1983899c106e37/4700bb5fff093883-16/s75x75_c1/40667027d464f7d47f38a4440cdf65023993a548.gifv" width="50" alt="atabook" title="sign my ata!">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://pronouns.cc/@rvffled">
-    <img src="https://64.media.tumblr.com/a718e27087ccc490c7e24df904d69b9c/4700bb5fff093883-75/s75x75_c1/dc128a632b6fc0f8a420f8fff629f8c9bca88603.gifv" width="50" alt="pronouns.cc" title="my pronouns.cc!">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://discordapp.com/users/589684728404115461">
-    <img src="https://64.media.tumblr.com/a9ba5e66b67c3c59eb9fb0e7a5f7c76f/4700bb5fff093883-53/s75x75_c1/3169a52f40a7e3553c4e08ddfeeb602d55fab7fa.gifv" width="50" alt="discord" title="add me on discord!">
-  </a>
-</p>
+  <a href="https://rvffled.atabook.org/"><img src="https://64.media.tumblr.com/e97d2c850e86daed6a1983899c106e37/4700bb5fff093883-16/s75x75_c1/40667027d464f7d47f38a4440cdf65023993a548.gifv" width="50" alt="atabook" title="sign my ata!"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://pronouns.cc/@rvffled"><img src="https://64.media.tumblr.com/a718e27087ccc490c7e24df904d69b9c/4700bb5fff093883-75/s75x75_c1/dc128a632b6fc0f8a420f8fff629f8c9bca88603.gifv" width="50" alt="pronouns.cc" title="my pronouns.cc!"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://discordapp.com/users/589684728404115461"><img src="https://64.media.tumblr.com/a9ba5e66b67c3c59eb9fb0e7a5f7c76f/4700bb5fff093883-53/s75x75_c1/3169a52f40a7e3553c4e08ddfeeb602d55fab7fa.gifv" width="50" alt="discord" title="add me on discord!"></a>
 
-<br>
+  <br>
+
+  $\color{#778c9e}{\scriptsize\text{ata}}\color{#b59792}{\scriptsize\text{　　.　　}}\color{#aac5c9}{\scriptsize\text{prns}}\color{#b59792}{\scriptsize\text{　　.　　}}\color{#c2dcd5}{\scriptsize\text{discord}}$
+
+</div>
 
 <br>
 
