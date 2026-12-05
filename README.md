@@ -2,9 +2,8 @@
   <img src="https://komarev.com/ghpvc/?username=ruffledram&label=✉&color=91a9b6&style=flat-square">
 </p>
 
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=20&duration=3500&pause=2000&color=C2DCD5&center=true&vCenter=true&repeat=true&width=450&height=45&lines=All+down+hill+since+[[%2797]]..." alt=" "All down hill since [['97]]..." />
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=20&duration=3500&pause=2000&color=C2DCD5&center=true&vCenter=true&repeat=true&width=450&height=45&lines=All+down+hill+since+[[%2797]]..." alt="All down hill since [['97]]..." />
 </p>
 
 <p align="center">
@@ -15,39 +14,24 @@
   $\color{#897877}{\text{──}}\color{#b59792}{\text{─ㅤ}}\color{#dedfd6}{\text{୨୧}}\color{#b59792}{\text{ㅤ─}}\color{#897877}{\text{──}}$
 </p>
 
-<div align="center">
-  
-<table>
-  <tr>
-    <td align="center">
-      $\color{#778c9e}{\text{ata}}$
-      <br>
-      <a href="https://rvffled.atabook.org/">﹫</a>
-    </td>
-    <td align="center">
-      $\color{#aac5c9}{\text{prns.cc}}$
-      <br>
-      <a href="https://pronouns.cc/@rvffled">﹫</a>
-    </td>
-    <td align="center">
-      $\color{#c2dcd5}{\text{discord}}$
-      <br>
-      <a href="https://discordapp.com/users/589684728404115461">﹫</a>
-    </td>
-    <td align="center">
-      $\color{#b59792}{\text{patreon}}$
-      <br>
-      <a href="https://www.patreon.com/cw/HyperzChaos">﹫</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://rvffled.atabook.org/">
+    <img src="https://64.media.tumblr.com/e97d2c850e86daed6a1983899c106e37/4700bb5fff093883-16/s75x75_c1/40667027d464f7d47f38a4440cdf65023993a548.gifv" width="50" alt="atabook" title="sign my ata!">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://pronouns.cc/@rvffled">
+    <img src="https://64.media.tumblr.com/a718e27087ccc490c7e24df904d69b9c/4700bb5fff093883-75/s75x75_c1/dc128a632b6fc0f8a420f8fff629f8c9bca88603.gifv" width="50" alt="pronouns.cc" title="my pronouns.cc!">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://discordapp.com/users/589684728404115461">
+    <img src="https://64.media.tumblr.com/a9ba5e66b67c3c59eb9fb0e7a5f7c76f/4700bb5fff093883-53/s75x75_c1/3169a52f40a7e3553c4e08ddfeeb602d55fab7fa.gifv" width="50" alt="discord" title="add me on discord!">
+  </a>
+</p>
 
-</div>
+<br>
 
-  <br>
+<br>
 
-  <br>
-  
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31seofcbs3nhcviqd3wzjugyq3ce&cover_image=true&theme=novatorem&show_offline=false&background_color=dedfd6&interchange=false&profanity=false&hide_remaster=false&bar_color=91a9b6&bar_color_cover=false">
