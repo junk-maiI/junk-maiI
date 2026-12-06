@@ -65,6 +65,6 @@
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31seofcbs3nhcviqd3wzjugyq3ce&cover_image=true&theme=novatorem&show_offline=false&background_color=dedfd6&interchange=false&profanity=false&hide_remaster=false&bar_color=91a9b6&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31seofcbs3nhcviqd3wzjugyq3ce&cover_image=true&theme=novatorem&show_offline=true&background_color=dedfd6&interchange=false&profanity=false&hide_remaster=false&bar_color=91a9b6&bar_color_cover=false">
   </a>
 </p>
