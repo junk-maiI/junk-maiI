@@ -41,7 +41,6 @@
     <a href="https://github.com/DWN-Infinity"><b>zero</b></a>
     <br>
     <a href="https://github.com/08clipse"><b>miles</b></a> ㅤ
-    <a href="https://github.com/frutigersprout"><b>rin</b></a>
   </p>
 
   <p align="center">
