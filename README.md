@@ -86,8 +86,12 @@
   </p>
 
   <p align="center">
-    These are the two skins i use the most hehe, i love my spam sona dearly!
-  </p>
+  $\color{#91a9b6}{\text{These are }}\color{#c2dcd5}{\text{the two skins }}\color{#91a9b6}{\text{i use the most }}\color{#b59792}{\text{hehe,}}$
+  <br>
+  $\color{#91a9b6}{\text{i love my }}\color{#c2dcd5}{\text{spam sona }}\color{#b59792}{\text{dearly!}}$
+  <br><br>
+  $\color{#897877}{\scriptsize\text{}}\color{#b59792}{\scriptsize\text{ㅤartwork by meㅤ}}\color{#897877}{\scriptsize\text{}}$
+</p>
 
 </details>
 
