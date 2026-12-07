@@ -60,7 +60,36 @@
   </p>
   
 </details>
+
 <br>
+
+<details align="center">
+  <summary>
+    $\color{#91a9b6}{\text{spamton }}\color{#c2dcd5}{\text{sona}}$
+  </summary>
+
+  <br>
+
+  <table align="center">
+    <tr>
+      <td align="center">
+        <img src="https://files.catbox.moe/jc2pk3.png" height="280">
+      </td>
+      <td align="center">
+        <img src="https://files.catbox.moe/fdxcro.png" height="280">
+      </td>
+    </tr>
+  </table>
+
+  <p align="center">
+    $\color{#897877}{\text{──}}\color{#b59792}{\text{─ㅤ}}\color{#dedfd6}{\text{୨୧}}\color{#b59792}{\text{ㅤ─}}\color{#897877}{\text{──}}$
+  </p>
+
+  <p align="center">
+    These are the two skins i use the most hehe, i love my spam sona dearly!
+  </p>
+
+</details>
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
