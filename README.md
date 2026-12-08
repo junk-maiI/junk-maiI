@@ -39,7 +39,6 @@
   <p align="center">
     <a href="https://github.com/thydoxtrine"><b>dix</b></a>        
     <a href="https://github.com/DWN-Infinity"><b>zero</b></a>
-    <br>
     <a href="https://github.com/08clipse"><b>miles</b></a> ㅤ
   </p>
 
@@ -52,10 +51,8 @@
     <br>
     <a href="https://github.com/CosmeticStar"><b>star</b></a>
     <br><a href="https://github.com/intermetalliclunation"><b>lune</b></a>
-    <br>
      <a href="https://github.com/potentiallyhomelessman"><b>dess / asra</b></a>
-    <br>
-    <a href="https://github.com/sanestpsychopathever"><b>psycho</b></a>
+   <a href="https://github.com/sanestpsychopathever"><b>psycho</b></a>
     <br>
   </p>
   
